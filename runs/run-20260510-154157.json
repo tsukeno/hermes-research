@@ -1,0 +1,135 @@
+{
+  "run_id": "run-20260510-154157",
+  "question": "What is Nous Hermes 3 and how does it differ from base Llama 3",
+  "backend": "dryrun",
+  "model": "hermes-dryrun-stub-1",
+  "started_at": 1778427717.5380068,
+  "finished_at": 1778427719.6619773,
+  "steps": [
+    {
+      "index": 1,
+      "title": "Plan and search",
+      "tool": "search_web",
+      "args": {
+        "query": "What is Nous Hermes 3 and how does it differ from base Llama 3"
+      },
+      "ok": true,
+      "output_preview": "[1] Hermes 3 - NOUS RESEARCH - https://nousresearch.com/hermes3 Hermes 3 was created by fine-tuning Llama 3.1 8B, 70B and 405B, and training on a dataset of primarily synthetically generated responses. The model boasts comparable and superior performance to Llama 3.1 while unlocking deeper capabilities in reasoning an\u2026",
+      "prompt_tokens": 75,
+      "completion_tokens": 26,
+      "duration_ms": 1011
+    },
+    {
+      "index": 2,
+      "title": "Fetch source #1: Hermes 3 - NOUS RESEARCH",
+      "tool": "fetch_url",
+      "args": {
+        "url": "https://nousresearch.com/hermes3"
+      },
+      "ok": true,
+      "output_preview": "Hermes 3 - NOUS RESEARCH {\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"/hermes3/\",\"url\":\"/hermes3/\",\"name\":\"Hermes 3 - NOUS RESEARCH\",\"isPartOf\":{\"@id\":\"/#website\"},\"datePublished\":\"2024-08-14T22:33:29+00:00\",\"dateModified\":\"2025-06-13T22:15:03+00:00\",\"description\":\"Hermes 3 contains advanced lo\u2026",
+      "prompt_tokens": 86,
+      "completion_tokens": 18,
+      "duration_ms": 90
+    },
+    {
+      "index": 3,
+      "title": "Fetch source #2: NousResearch/Hermes-3-Llama-3.2-3B \u00b7 Hugging Face",
+      "tool": "fetch_url",
+      "args": {
+        "url": "https://huggingface.co/NousResearch/Hermes-3-Llama-3.2-3B"
+      },
+      "ok": true,
+      "output_preview": "const guestTheme = document.cookie.match(/theme=(\\w+)/)?.[1]; document.documentElement.classList.toggle('dark', guestTheme === 'dark' || ( (!guestTheme || guestTheme === 'system') && window.matchMedia('(prefers-color-scheme: dark)').matches)); NousResearch/Hermes-3-Llama-3.2-3B \u00b7 Hugging Face ((window.plausible = wind\u2026",
+      "prompt_tokens": 92,
+      "completion_tokens": 24,
+      "duration_ms": 114
+    },
+    {
+      "index": 4,
+      "title": "Fetch source #3: Nous: Hermes 3 405B Instruct - Nousresearch | LLMIndex",
+      "tool": "fetch_url",
+      "args": {
+        "url": "https://llmindex.net/models/hermes-3-llama-3-1-405b"
+      },
+      "ok": true,
+      "output_preview": "Nous: Hermes 3 405B Instruct by Nousresearch - AI Model Details | LLMIndex | LLMIndex {\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"LLMIndex\",\"url\":\"https://llmindex.net\",\"description\":\"The most comprehensive database of large language models. Compare specs, benchmarks, pricing, and find the best LLM for \u2026",
+      "prompt_tokens": 90,
+      "completion_tokens": 23,
+      "duration_ms": 904
+    },
+    {
+      "index": 5,
+      "title": "Extract facts from source #1",
+      "tool": "extract_facts",
+      "args": {
+        "focus": "What is Nous Hermes 3 and how does it differ from base Llama 3"
+      },
+      "ok": true,
+      "output_preview": "- Hermes 3 was created by fine-tuning Llama 3.1 8B, 70B and 405B, and training on a dataset of primarily synthetically generated responses.",
+      "prompt_tokens": 225,
+      "completion_tokens": 27,
+      "duration_ms": 0
+    },
+    {
+      "index": 6,
+      "title": "Extract facts from source #2",
+      "tool": "extract_facts",
+      "args": {
+        "focus": "What is Nous Hermes 3 and how does it differ from base Llama 3"
+      },
+      "ok": false,
+      "output_preview": "",
+      "prompt_tokens": 225,
+      "completion_tokens": 27,
+      "duration_ms": 0
+    },
+    {
+      "index": 7,
+      "title": "Extract facts from source #3",
+      "tool": "extract_facts",
+      "args": {
+        "focus": "What is Nous Hermes 3 and how does it differ from base Llama 3"
+      },
+      "ok": true,
+      "output_preview": "- About Nous: Hermes 3 405B Instruct Nous Hermes 3 405B Instruct is an open-source large language model developed by NousResearch, based on the Llama-3.1 405B foundation model. - References [ 1 ] relevanceai.com - https://relevanceai.com/llm-models/utilize-nous-hermes-3-405b-instruct-for-free [ 2 ] dataloop.ai - https\u2026",
+      "prompt_tokens": 225,
+      "completion_tokens": 27,
+      "duration_ms": 0
+    },
+    {
+      "index": 8,
+      "title": "Compose markdown report",
+      "tool": "finish",
+      "args": {
+        "summary": "report ready"
+      },
+      "ok": true,
+      "output_preview": "# Research report **Question**: What is Nous Hermes 3 and how does it differ from base Llama 3 ## Findings ### 1. Hermes 3 - NOUS RESEARCH Source: https://nousresearch.com/hermes3 - Hermes 3 was created by fine-tuning Llama 3.1 8B, 70B and 405B, and training on a dataset of primarily synthetically generated responses.\u2026",
+      "prompt_tokens": 224,
+      "completion_tokens": 13,
+      "duration_ms": 0
+    }
+  ],
+  "sources": [
+    {
+      "rank": 1,
+      "title": "Hermes 3 - NOUS RESEARCH",
+      "url": "https://nousresearch.com/hermes3"
+    },
+    {
+      "rank": 2,
+      "title": "NousResearch/Hermes-3-Llama-3.2-3B \u00b7 Hugging Face",
+      "url": "https://huggingface.co/NousResearch/Hermes-3-Llama-3.2-3B"
+    },
+    {
+      "rank": 3,
+      "title": "Nous: Hermes 3 405B Instruct - Nousresearch | LLMIndex",
+      "url": "https://llmindex.net/models/hermes-3-llama-3-1-405b"
+    }
+  ],
+  "report": "# Research report\n\n**Question**: What is Nous Hermes 3 and how does it differ from base Llama 3\n\n## Findings\n\n### 1. Hermes 3 - NOUS RESEARCH\nSource: https://nousresearch.com/hermes3\n\n- Hermes 3 was created by fine-tuning Llama 3.1 8B, 70B and 405B, and training on a dataset of primarily synthetically generated responses.\n\n### 2. NousResearch/Hermes-3-Llama-3.2-3B \u00b7 Hugging Face\nSource: https://huggingface.co/NousResearch/Hermes-3-Llama-3.2-3B\n\n\n### 3. Nous: Hermes 3 405B Instruct - Nousresearch | LLMIndex\nSource: https://llmindex.net/models/hermes-3-llama-3-1-405b\n\n- About Nous: Hermes 3 405B Instruct Nous Hermes 3 405B Instruct is an open-source large language model developed by NousResearch, based on the Llama-3.1 405B foundation model.\n- References [ 1 ] relevanceai.com - https://relevanceai.com/llm-models/utilize-nous-hermes-3-405b-instruct-for-free [ 2 ] dataloop.ai - https://dataloop.ai/library/model/nousresearch_hermes-3-llama-31-405b-fp8/ [ 3 ]\n- Nous: Hermes 3 405B Instruct by Nousresearch - AI Model Details | LLMIndex | LLMIndex {\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"LLMIndex\",\"url\":\"https://llmindex.net\",\"description\":\"The most comprehensive database of large language models.\n- Hermes 3 is competitive, if not superior, to Llama-3.1 Instruct models at general capabilities, with varying strengths and weaknesses attributable between the two.\n\n## Sources\n1. [Hermes 3 - NOUS RESEARCH](https://nousresearch.com/hermes3)\n2. [NousResearch/Hermes-3-Llama-3.2-3B \u00b7 Hugging Face](https://huggingface.co/NousResearch/Hermes-3-Llama-3.2-3B)\n3. [Nous: Hermes 3 405B Instruct - Nousresearch | LLMIndex](https://llmindex.net/models/hermes-3-llama-3-1-405b)",
+  "total_prompt_tokens": 1242,
+  "total_completion_tokens": 185,
+  "total_tokens": 1427
+}

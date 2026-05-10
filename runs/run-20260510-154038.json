@@ -1,0 +1,135 @@
+{
+  "run_id": "run-20260510-154038",
+  "question": "What is Nous Hermes 3 and how does it differ from base Llama 3",
+  "backend": "dryrun",
+  "model": "hermes-dryrun-stub-1",
+  "started_at": 1778427638.5933926,
+  "finished_at": 1778427640.3425496,
+  "steps": [
+    {
+      "index": 1,
+      "title": "Plan and search",
+      "tool": "search_web",
+      "args": {
+        "query": "What is Nous Hermes 3 and how does it differ from base Llama 3"
+      },
+      "ok": true,
+      "output_preview": "[1] Hermes 3 - NOUS RESEARCH - https://nousresearch.com/hermes3 Hermes 3 was created by fine-tuning Llama 3.1 8B, 70B and 405B, and training on a dataset of primarily synthetically generated responses. The model boasts comparable and superior performance to Llama 3.1 while unlocking deeper capabilities in reasoning an\u2026",
+      "prompt_tokens": 75,
+      "completion_tokens": 26,
+      "duration_ms": 1059
+    },
+    {
+      "index": 2,
+      "title": "Fetch source #1: Hermes 3 - NOUS RESEARCH",
+      "tool": "fetch_url",
+      "args": {
+        "url": "https://nousresearch.com/hermes3"
+      },
+      "ok": true,
+      "output_preview": "Hermes 3 - NOUS RESEARCH {\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"/hermes3/\",\"url\":\"/hermes3/\",\"name\":\"Hermes 3 - NOUS RESEARCH\",\"isPartOf\":{\"@id\":\"/#website\"},\"datePublished\":\"2024-08-14T22:33:29+00:00\",\"dateModified\":\"2025-06-13T22:15:03+00:00\",\"description\":\"Hermes 3 contains advanced lo\u2026",
+      "prompt_tokens": 86,
+      "completion_tokens": 18,
+      "duration_ms": 122
+    },
+    {
+      "index": 3,
+      "title": "Fetch source #2: NousResearch/Hermes-3-Llama-3.2-3B \u00b7 Hugging Face",
+      "tool": "fetch_url",
+      "args": {
+        "url": "https://huggingface.co/NousResearch/Hermes-3-Llama-3.2-3B"
+      },
+      "ok": true,
+      "output_preview": "const guestTheme = document.cookie.match(/theme=(\\w+)/)?.[1]; document.documentElement.classList.toggle('dark', guestTheme === 'dark' || ( (!guestTheme || guestTheme === 'system') && window.matchMedia('(prefers-color-scheme: dark)').matches)); NousResearch/Hermes-3-Llama-3.2-3B \u00b7 Hugging Face ((window.plausible = wind\u2026",
+      "prompt_tokens": 92,
+      "completion_tokens": 24,
+      "duration_ms": 167
+    },
+    {
+      "index": 4,
+      "title": "Fetch source #3: Nous-Hermes-3-Llama-3.1-405B \u2014 Grokipedia",
+      "tool": "fetch_url",
+      "args": {
+        "url": "https://grokipedia.com/page/Nous-Hermes-3-Llama-31-405B"
+      },
+      "ok": true,
+      "output_preview": "Nous-Hermes-3-Llama-3.1-405B \u2014 Grokipedia (function(){ var t = localStorage.getItem('theme'); if (t === 'light') document.documentElement.classList.remove('dark'); else if (t === 'dark') document.documentElement.classList.add('dark'); else { // system preference if (window.matchMedia('(prefers-color-scheme: light)').m\u2026",
+      "prompt_tokens": 91,
+      "completion_tokens": 24,
+      "duration_ms": 395
+    },
+    {
+      "index": 5,
+      "title": "Extract facts from source #1",
+      "tool": "extract_facts",
+      "args": {
+        "focus": "What is Nous Hermes 3 and how does it differ from base Llama 3"
+      },
+      "ok": true,
+      "output_preview": "- Hermes 3 was created by fine-tuning Llama 3.1 8B, 70B and 405B, and training on a dataset of primarily synthetically generated responses.",
+      "prompt_tokens": 225,
+      "completion_tokens": 27,
+      "duration_ms": 1
+    },
+    {
+      "index": 6,
+      "title": "Extract facts from source #2",
+      "tool": "extract_facts",
+      "args": {
+        "focus": "What is Nous Hermes 3 and how does it differ from base Llama 3"
+      },
+      "ok": false,
+      "output_preview": "",
+      "prompt_tokens": 225,
+      "completion_tokens": 27,
+      "duration_ms": 0
+    },
+    {
+      "index": 7,
+      "title": "Extract facts from source #3",
+      "tool": "extract_facts",
+      "args": {
+        "focus": "What is Nous Hermes 3 and how does it differ from base Llama 3"
+      },
+      "ok": false,
+      "output_preview": "",
+      "prompt_tokens": 225,
+      "completion_tokens": 27,
+      "duration_ms": 0
+    },
+    {
+      "index": 8,
+      "title": "Compose markdown report",
+      "tool": "finish",
+      "args": {
+        "summary": "report ready"
+      },
+      "ok": true,
+      "output_preview": "# Research report **Question**: What is Nous Hermes 3 and how does it differ from base Llama 3 ## Findings ### 1. Hermes 3 - NOUS RESEARCH Source: https://nousresearch.com/hermes3 - Hermes 3 was created by fine-tuning Llama 3.1 8B, 70B and 405B, and training on a dataset of primarily synthetically generated responses.\u2026",
+      "prompt_tokens": 224,
+      "completion_tokens": 13,
+      "duration_ms": 0
+    }
+  ],
+  "sources": [
+    {
+      "rank": 1,
+      "title": "Hermes 3 - NOUS RESEARCH",
+      "url": "https://nousresearch.com/hermes3"
+    },
+    {
+      "rank": 2,
+      "title": "NousResearch/Hermes-3-Llama-3.2-3B \u00b7 Hugging Face",
+      "url": "https://huggingface.co/NousResearch/Hermes-3-Llama-3.2-3B"
+    },
+    {
+      "rank": 3,
+      "title": "Nous-Hermes-3-Llama-3.1-405B \u2014 Grokipedia",
+      "url": "https://grokipedia.com/page/Nous-Hermes-3-Llama-31-405B"
+    }
+  ],
+  "report": "# Research report\n\n**Question**: What is Nous Hermes 3 and how does it differ from base Llama 3\n\n## Findings\n\n### 1. Hermes 3 - NOUS RESEARCH\nSource: https://nousresearch.com/hermes3\n\n- Hermes 3 was created by fine-tuning Llama 3.1 8B, 70B and 405B, and training on a dataset of primarily synthetically generated responses.\n\n### 2. NousResearch/Hermes-3-Llama-3.2-3B \u00b7 Hugging Face\nSource: https://huggingface.co/NousResearch/Hermes-3-Llama-3.2-3B\n\n\n### 3. Nous-Hermes-3-Llama-3.1-405B \u2014 Grokipedia\nSource: https://grokipedia.com/page/Nous-Hermes-3-Llama-31-405B\n\n\n## Sources\n1. [Hermes 3 - NOUS RESEARCH](https://nousresearch.com/hermes3)\n2. [NousResearch/Hermes-3-Llama-3.2-3B \u00b7 Hugging Face](https://huggingface.co/NousResearch/Hermes-3-Llama-3.2-3B)\n3. [Nous-Hermes-3-Llama-3.1-405B \u2014 Grokipedia](https://grokipedia.com/page/Nous-Hermes-3-Llama-31-405B)",
+  "total_prompt_tokens": 1243,
+  "total_completion_tokens": 186,
+  "total_tokens": 1429
+}
